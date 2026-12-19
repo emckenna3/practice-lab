@@ -1,0 +1,6 @@
+TTEC Digital Development Genesys Cloud Org
+ClientName:	EdM_ClientCredential4
+ClientId	5c5913a4-8f9b-4680-80e1-5e86dae02945
+ClientSecret	G35C__nTy93-j6AsvFO0jnrzrfQe-V-RqLg8G4hyf5i1Mb-EcYxiLsOPJoO4
+Region	https://login.usw2.pure.cloud
+https://api.usw2.pure.cloud
