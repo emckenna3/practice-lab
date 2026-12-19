@@ -69,6 +69,7 @@ function runTests() {
     startsWithHello("hell") === false ? "PASS" : "FAIL");
   
   console.log("Challenge for GitHub Commit: Pass")
+  console.log("Second Test: Success")
 }
 
 runTests();
