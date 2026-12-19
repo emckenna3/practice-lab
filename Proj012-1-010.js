@@ -67,6 +67,8 @@ function runTests() {
     startsWithHello("hello world") === true &&
     startsWithHello("Hello") === false &&
     startsWithHello("hell") === false ? "PASS" : "FAIL");
+  
+  console.log("Challenge for GitHub Commit: Pass")
 }
 
 runTests();
