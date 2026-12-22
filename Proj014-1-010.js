@@ -32,10 +32,10 @@ function sumEveryOther(limit) {
   // Return the total
   let total = 0;
   // your loop here
-  for (i = 1; i <= limit; i++) {
-    console.log(i);
-    
-
+  for (i = 1; i <= limit; i++) {    
+    if (i % 2 !== 0) {
+      total = total + i
+    } 
   }
   return total;
 }
@@ -44,7 +44,7 @@ function sumEveryOther(limit) {
 function fullName(first, last) {
   // TODO: Return a string that is first, a space, then last
   // Example: fullName("Ada", "Lovelace") → "Ada Lovelace"
-  return "";
+  return `${first} ${last}`;
 }
 
 // ---------- Automated checks (do not edit) ----------
